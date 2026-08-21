@@ -1,0 +1,5 @@
+.context
+.context/
+.env
+__pycache__/
+*.pyc

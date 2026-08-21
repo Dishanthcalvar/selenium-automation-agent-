@@ -1,0 +1,1 @@
+"""Navigate action handler."""

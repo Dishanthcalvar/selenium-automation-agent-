@@ -1,0 +1,1 @@
+"""Scroll action handler."""
