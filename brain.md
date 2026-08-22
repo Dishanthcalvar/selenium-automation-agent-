@@ -29,6 +29,28 @@ Reason:
 
 ## Changes
 
+### 2026-08-22 - Added class docstrings to action models
+
+What changed:
+- Added missing docstrings to action classes in `Agentic development/models/action.py`:
+	- `NavigateAction`, `ClickAction`, `TypeAction`, `ScrollAction`, `WaitAction`,
+		`BackAction`, `ForwardAction`, `SelectAction`, `PressKeyAction`, `DoneAction`.
+
+Why:
+- Improve readability for beginner learning flow.
+- Make each structured action intent explicit and self-documented.
+
+### 2026-08-22 - Agent action schema implemented
+
+What changed:
+- Implemented structured action models in `Agentic development/models/action.py` using `pydantic`.
+- Added action enum and typed models for: `navigate`, `click`, `type`, `scroll`, `wait`, `back`, `forward`, `select`, `press_key`, `done`.
+- Enabled strict validation (`extra=forbid`) to reject unexpected fields.
+
+Why:
+- Enforce safe, predictable contract between planner output and Selenium execution.
+- Prevent malformed LLM outputs from directly reaching action executor.
+
 ### 2026-08-22 - Requirements installed in venv
 
 What changed:
